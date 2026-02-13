@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<robot name="cone_model">
+
+  <link name="base_link">
+
+    <visual>
+      <origin xyz="0 0 -0.07" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://cone_models/meshes/small_orange.dae"
+              scale="1 1 1"/>
+      </geometry>
+    </visual>
+    <collision>
+      <!-- Half height offset -->
+      <origin xyz="0 0 0.15" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.12" length="0.30"/>
+      </geometry>
+    </collision>
+
+    <!-- INERTIAL -->
+    <inertial>
+      <origin xyz="0 0 0.15" rpy="0 0 0"/>
+      <mass value="0.8"/>
+
+      <!-- Approximated inertia tensor -->
+      <inertia
+        ixx="0.004"
+        ixy="0.0"
+        ixz="0.0"
+        iyy="0.004"
+        iyz="0.0"
+        izz="0.002"/>
+    </inertial>
+
+  </link>
+
+</robot>

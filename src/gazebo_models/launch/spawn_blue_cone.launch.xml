@@ -1,0 +1,7 @@
+<?xml version='1.0' ?>
+<launch>
+ <!-- Publish URDF file in robot_description topic -->
+ <include file="$(find-pkg-share cone_models)/launch/blue_cone.launch.py"/>
+ <!-- Read robot_description an dspawn in gazebo running sim -->
+ <include file="$(find-pkg-share gazebo_models)/launch/spawn_cone_description.launch.py"/>
+</launch>

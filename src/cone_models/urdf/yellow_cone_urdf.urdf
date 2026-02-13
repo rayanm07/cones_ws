@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<robot name="cone_model">
+
+  <link name="base_link">
+
+    <!-- VISUAL -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://cone_models/meshes/yellow.dae"
+              scale="1 1 1"/>
+      </geometry>
+    </visual>
+
+    <!-- COLLISION -->
+    <collision>
+      <!-- Centered at half height -->
+      <origin xyz="0 0 0.15" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.12" length="0.30"/>
+      </geometry>
+    </collision>
+
+    <!-- INERTIAL -->
+    <inertial>
+      <origin xyz="0 0 0.15" rpy="0 0 0"/>
+      <mass value="0.8"/>
+      <inertia
+        ixx="0.004"
+        ixy="0.0"
+        ixz="0.0"
+        iyy="0.004"
+        iyz="0.0"
+        izz="0.002"/>
+    </inertial>
+
+  </link>
+
+</robot>
